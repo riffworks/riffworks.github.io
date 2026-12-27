@@ -58,8 +58,8 @@ window.PORTFOLIO_PROJECTS = [
       "Penghitung penghematan kertas (Ekoteologi)",
       "Pencarian/filter tamu, Export CSV & Cetak Laporan"
     ],
-    stack: ["Google Apps Script", "Google Form", "Google Sheets"],
-    url: "https://script.google.com/macros/s/AKfycby3OcS4S-gURj2XMix0SfaOS0pgIoiY6EURMCQsl7hVirMSEmh5klEh4Woij6E1RyjgUw/exec",
+    stack: ["GitHub Pages", "Google Apps Script", "Google Form & Sheets"],
+    url: "https://bdkbandung.github.io/santun/",
     tint: "rgba(255, 209, 168, 0.4)"
   },
   {
