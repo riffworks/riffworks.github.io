@@ -16,8 +16,8 @@ window.PORTFOLIO_PROJECTS = [
       "Portal Kasubbag TU & Tim Prakom berproteksi PIN",
       "Delegasi beban kerja, rekap IT Support & cetak bukti SKP"
     ],
-    stack: ["Google Apps Script", "Google Sites", "Tema Terang/Gelap"],
-    url: "https://sites.google.com/view/siprakom",
+    stack: ["GitHub Pages", "Google Apps Script", "Tema Terang/Gelap"],
+    url: "https://bdkbandung.github.io/siprakom/",
     tint: "rgba(250, 214, 230, 0.35)"
   },
   {
